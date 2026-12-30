@@ -1,0 +1,23 @@
+feature,area,priority,original,clone,notes
+Add IP/DVR/NVR camera manually (IP/port/user/pass),devices,must,yes,yes,Supports standard RTSP/HTTP/MJPEG/HLS with URL auto-builder
+Add multi-channel NVR in one step (4/8/16 ch),devices,should,yes,yes,Quick NVR wizard creates channels 1..N automatically
+LAN auto-discovery (ONVIF WS-Discovery),devices,should,yes,yes,UDP multicast scan finds compatible cameras on local Wi-Fi
+QR/phone web helper to add cameras without TV remote typing,devices,could,no,yes,Built-in local HTTP server on port 8080 lets user paste URLs from phone
+Multi-camera live view split screen (1x1 2x2 3x3 4x4),live,must,yes,yes,Smooth grid switching designed for D-Pad remote
+Fullscreen single camera toggle with quick prev/next channel,live,must,yes,yes,Press OK on any camera tile to expand; Left/Right switches channels
+Auto-reconnect on dropped RTSP stream,live,must,yes,yes,Fixes top user complaint: automatic backoff retry with status badge
+TCP/UDP transport selection for RTSP stability,live,should,yes,yes,TCP default avoids packet loss over Wi-Fi
+Main stream (HD) / Sub stream (SD) quick switch,live,should,yes,yes,Sub stream keeps 4/9/16 grid smooth on TV hardware
+Auto-cycle tour mode across cameras,live,should,yes,yes,Rotates pages or single cameras automatically every N seconds
+PTZ Pan/Tilt/Zoom control with TV D-Pad,ptz,must,yes,yes,Uses ONVIF SOAP ContinuousMove/Stop over HTTP
+PTZ Preset positions (1-4),ptz,could,yes,yes,Go-to and save presets via ONVIF SOAP
+Capture snapshot from live view,recording,must,yes,yes,Saves PNG locally with timestamp and shows in gallery
+Local snapshots & recordings gallery viewer,playback,must,yes,yes,Browse zoom and delete captured snapshots on TV
+Remote NVR playback stream launcher,playback,should,yes,yes,Opens RTSP playback URL for saved dates/channels
+Motion/connection alarm status & event log,alarms,must,yes,yes,Tracks camera offline/online/reconnect events with arm/disarm toggle
+Hardware vs Software decoder setting,settings,should,yes,yes,Configurable in settings for TV box compatibility
+App PIN lock protection,settings,should,yes,yes,4-digit PIN lock optional for securing camera feeds on shared TV
+Arabic (RTL) and English UI toggle,settings,must,yes,yes,Full bilingual support with RTL layout for TV
+Built-in demo/simulation camera tiles,live,could,no,yes,Lets user preview 1/4/9/16 TV grid immediately without real cameras
+Clear cache and JSON config backup/restore,settings,could,yes,yes,Export/import camera list as JSON
+Vendor cloud P2P relay login,devices,could,yes,skip,Requires proprietary vendor cloud servers and private SDK

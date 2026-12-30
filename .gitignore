@@ -1,0 +1,16 @@
+# Gradle / Android build outputs
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+
+# Keystores (never commit private signing keys)
+*.jks
+*.keystore
+
+# APK kept in GitHub Releases, not duplicated in git history
+*.apk
+*.aab

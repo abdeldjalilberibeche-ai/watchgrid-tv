@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WatchGrid TV</string>
+    <string name="nav_live">البث المباشر</string>
+    <string name="nav_devices">الكاميرات</string>
+    <string name="nav_ptz">تحكم PTZ</string>
+    <string name="nav_playback">اللقطات والتسجيل</string>
+    <string name="nav_alarms">التنبيهات</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="nav_hint">اضغط OK للتحديد • سهم الرجوع للقائمة</string>
+</resources>

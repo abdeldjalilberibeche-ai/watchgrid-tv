@@ -1,0 +1,11 @@
+{
+  "avoid": [
+    "EasyViewer",
+    "EasyViewer Pro",
+    "com.mm.android.direct.EasyViewerPro"
+  ],
+  "domains": [
+    "easyviewerpro.org"
+  ],
+  "colors": []
+}

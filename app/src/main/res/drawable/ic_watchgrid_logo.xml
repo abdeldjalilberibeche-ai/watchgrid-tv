@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer shield silhouette -->
+    <path
+        android:fillColor="#0E2A3D"
+        android:strokeColor="#22D3EE"
+        android:strokeWidth="3.5"
+        android:pathData="M54,14 L86,26 L86,54 C86,74 71,88 54,95 C37,88 22,74 22,54 L22,26 Z" />
+    <!-- 2x2 CCTV grid cells -->
+    <path
+        android:fillColor="#06B6D4"
+        android:pathData="M36,36 L51,36 L51,51 L36,51 Z" />
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M57,36 L72,36 L72,51 L57,51 Z" />
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M36,57 L51,57 L51,72 L36,72 Z" />
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M57,57 L72,57 L72,72 L57,72 Z" />
+    <!-- Live pulse dot inside top-right -->
+    <path
+        android:fillColor="#0B1120"
+        android:pathData="M64.5,43.5 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path
+        android:fillColor="#F1F5F9"
+        android:pathData="M43.5,43.5 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+    <path
+        android:fillColor="#0B1120"
+        android:pathData="M64.5,64.5 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+</vector>
