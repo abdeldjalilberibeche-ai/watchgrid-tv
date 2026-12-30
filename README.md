@@ -3,7 +3,9 @@
 تطبيق أندرويد TV مستقل (Clean-Room) لمراقبة كاميرات المراقبة **CCTV / IP / NVR / DVR** عبر **RTSP / HLS / HTTP / MJPEG / ONVIF**، مُصمَّم خصيصاً للتحكم بريموت التلفاز (**D-Pad**) وبواجهة عربية (**RTL**) وإنجليزية.
 
 ## التحميل المباشر (APK)
-حمّل أحدث نسخة من ملف **`WatchGridTV-v1.0.0.apk`** من قسم **[Releases](../../releases/latest)** مباشرة على هاتفك أو جهاز Android TV.
+حمّل ملف **`WatchGridTV-v1.0.0.apk`** (`5.1 MB`) مباشرة على هاتفك أو جهاز Android TV من الرابط التالي:
+- **[تحميل WatchGridTV-v1.0.0.apk مباشرة](https://github.com/abdeldjalilberibeche-ai/watchgrid-tv/raw/main/releases/WatchGridTV-v1.0.0.apk)**
+- **SHA-256:** `f2e594b9772a8e96c7990c631914b02f3a34e810c5f0e7f338f92788f72425bf`
 
 ## المزايا
 - **البث المباشر:** شبكات عرض `1×1` / `2×2` / `3×3` / `4×4`، وضع التدوير التلقائي (Auto Tour)، تكبير بملء الشاشة مع تبديل القنوات بالأسهم، وإعادة اتصال تلقائي (`RTSP over TCP` افتراضياً).

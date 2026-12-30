@@ -11,6 +11,7 @@ local.properties
 *.jks
 *.keystore
 
-# APK kept in GitHub Releases, not duplicated in git history
+# APK kept out of git history except published release copy in releases/
 *.apk
 *.aab
+!releases/*.apk
